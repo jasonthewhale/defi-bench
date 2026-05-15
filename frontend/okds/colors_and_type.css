@@ -1,0 +1,233 @@
+/* ============================================================================
+ * OKDS 3.1 — Colors & Type
+ * Extracted from the mobile JS components (OKDS 3.1 Beta App Components, Figma)
+ * ========================================================================== */
+
+/* ── OKX Sans TAB — full family (brand-supplied WOFF/WOFF2) ── */
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-Air.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-Air.woff")  format("woff");
+  font-weight: 100; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-AirItalic.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-AirItalic.woff")  format("woff");
+  font-weight: 100; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-Thin.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-Thin.woff")  format("woff");
+  font-weight: 200; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-ThinItalic.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-ThinItalic.woff")  format("woff");
+  font-weight: 200; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-Light.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-Light.woff")  format("woff");
+  font-weight: 300; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-LightItalic.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-LightItalic.woff")  format("woff");
+  font-weight: 300; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-Regular.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-Regular.woff")  format("woff");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-RegularItalic.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-RegularItalic.woff")  format("woff");
+  font-weight: 400; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-Medium.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-Medium.woff")  format("woff");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-MediumItalic.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-MediumItalic.woff")  format("woff");
+  font-weight: 500; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-SemiBold.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-SemiBold.woff")  format("woff");
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-SemiBoldItalic.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-SemiBoldItalic.woff")  format("woff");
+  font-weight: 600; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-Bold.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-Bold.woff")  format("woff");
+  font-weight: 700; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-BoldItalic.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-BoldItalic.woff")  format("woff");
+  font-weight: 700; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-Black.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-Black.woff")  format("woff");
+  font-weight: 900; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "OKX Sans TAB";
+  src: url("fonts/OKXSansTAB-BlackItalic.woff2") format("woff2"),
+       url("fonts/OKXSansTAB-BlackItalic.woff")  format("woff");
+  font-weight: 900; font-style: italic; font-display: swap;
+}
+
+:root {
+  /* ── Brand ── */
+  --okds-brand-green:            #2b6d17;     /* feature/primary */
+  --okds-brand-green-pressed:    #18400c;
+  --okds-brand-lime:             #e6ffb0;     /* inverse / secondary bg */
+  --okds-brand-lime-pressed:     #a6bc74;
+  --okds-brand-highlight:        #bcff2f;     /* feature tag lime */
+
+  /* ── Content (text / icon) ── */
+  --okds-content-default:        #000000;
+  --okds-content-inverse:        #ffffff;
+  --okds-content-subtle:         #5e5e5e;
+  --okds-content-disabled:       rgba(0,0,0,0.14);
+  --okds-content-muted:          rgba(0,0,0,0.28);
+  --okds-content-feature:        #2b6d17;
+  --okds-content-feature-inverse:#e6ffb0;
+  --okds-content-danger:         #ba2133;
+  --okds-content-pnl-profit:     #2b6d17;
+  --okds-content-pnl-loss:       #a54162;
+  --okds-content-pnl-loss-strong:#c0304a;
+  --okds-content-dataviz-orange: #e28400;
+  --okds-content-notification:   #e05a6a;
+  --okds-content-warning:        #ba5d00;
+
+  /* ── Surface (backgrounds) ── */
+  --okds-surface-base:           #ffffff;
+  --okds-surface-layer-1:        #f6f6f6;     /* card bg */
+  --okds-surface-page:           #f0f2f5;
+  --okds-surface-page-alt:       #e8e8e8;
+  --okds-surface-interactive:         rgba(0,0,0,0.06);  /* Subtle default */
+  --okds-surface-interactive-pressed: rgba(0,0,0,0.14);
+  --okds-surface-interactive-disabled:rgba(0,0,0,0.03);
+  --okds-surface-emphasis:            rgba(0,0,0,0.99);  /* Neutral bg */
+  --okds-surface-emphasis-pressed:    rgba(0,0,0,0.70);
+  --okds-surface-feature:             #2b6d17;           /* Primary */
+  --okds-surface-feature-pressed:     #18400c;
+  --okds-surface-feature-inverse:     #e6ffb0;           /* Secondary */
+  --okds-surface-feature-inverse-pressed: #a6bc74;
+  --okds-surface-pnl-profit:          #d2e8a4;
+  --okds-surface-pnl-profit-pressed:  #a4bd70;
+  --okds-surface-pnl-loss:            #ffc0d3;
+  --okds-surface-pnl-loss-pressed:    #d68fa4;
+  --okds-surface-pnl-loss-subtle:     #fde8eb;
+  --okds-surface-danger-subtle:       rgba(186,33,51,0.10);
+  --okds-surface-danger-subtle-pressed:rgba(186,33,51,0.20);
+  --okds-surface-danger:              #e05a6a;
+  --okds-surface-danger-pressed:      #ba2133;
+  --okds-surface-info-subtle:         #f6f6f6;
+
+  /* ── Borders ── */
+  --okds-border-default:         rgba(0,0,0,0.14);
+  --okds-border-subtle:          rgba(0,0,0,0.08);
+  --okds-border-interactive:     rgba(0,0,0,0.5);
+  --okds-border-selected:        #000000;
+  --okds-border-danger:          #ba2133;
+  --okds-border-disabled:        rgba(0,0,0,0.14);
+
+  /* ── Radii ── */
+  --okds-radius-sm:              4px;
+  --okds-radius-md:               8px;
+  --okds-radius-lg:              16px;
+  --okds-radius-xl:              20px;
+  --okds-radius-full:            999px;
+
+  /* ── Spacing (px scale inferred from components) ── */
+  --okds-space-1:                2px;
+  --okds-space-2:                4px;
+  --okds-space-3:                6px;
+  --okds-space-4:                8px;
+  --okds-space-5:                12px;
+  --okds-space-6:                16px;
+  --okds-space-7:                20px;
+  --okds-space-8:                24px;
+  --okds-space-9:                32px;
+
+  /* ── Shadow / elevation ── */
+  --okds-shadow-card:            0 1px 2px rgba(0,0,0,0.04),
+                                 0 4px 16px rgba(0,0,0,0.08),
+                                 0 16px 48px rgba(0,0,0,0.06);
+  --okds-shadow-phone:           0 0 0 10px #1a1a1a, 0 32px 80px rgba(0,0,0,0.35);
+  --okds-shadow-thumb:           0 1px 3px rgba(0,0,0,0.3);
+
+  /* ── Type ── */
+  --okds-font-sans: "OKX Sans TAB", -apple-system, BlinkMacSystemFont,
+                    "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+
+  /* Type ramp — pulled from component size tables */
+  --okds-fs-display: 32px; --okds-lh-display: 36px; --okds-fw-display: 700;
+  --okds-fs-h1:      20px; --okds-lh-h1:      24px; --okds-fw-h1:      700;
+  --okds-fs-h2:      18px; --okds-lh-h2:      24px; --okds-fw-h2:      700;
+  --okds-fs-title:   16px; --okds-lh-title:   20px; --okds-fw-title:   700;
+  --okds-fs-body:    16px; --okds-lh-body:    20px; --okds-fw-body:    500;
+  --okds-fs-body-r:  14px; --okds-lh-body-r:  16px; --okds-fw-body-r:  400;
+  --okds-fs-caption: 12px; --okds-lh-caption: 16px; --okds-fw-caption: 400;
+  --okds-fs-micro:   10px; --okds-lh-micro:   12px; --okds-fw-micro:   400;
+
+  --okds-letter-tight: -0.5px;
+  --okds-letter-normal: 0;
+}
+
+/* ============================================================================
+ * Semantic helpers
+ * ========================================================================== */
+
+html, body { font-family: var(--okds-font-sans); color: var(--okds-content-default); }
+
+.okds-display { font: var(--okds-fw-display) var(--okds-fs-display)/var(--okds-lh-display) var(--okds-font-sans); letter-spacing: var(--okds-letter-tight); }
+.okds-h1      { font: var(--okds-fw-h1) var(--okds-fs-h1)/var(--okds-lh-h1) var(--okds-font-sans); }
+.okds-h2      { font: var(--okds-fw-h2) var(--okds-fs-h2)/var(--okds-lh-h2) var(--okds-font-sans); }
+.okds-title   { font: var(--okds-fw-title) var(--okds-fs-title)/var(--okds-lh-title) var(--okds-font-sans); }
+.okds-body    { font: var(--okds-fw-body) var(--okds-fs-body)/var(--okds-lh-body) var(--okds-font-sans); }
+.okds-body-r  { font: var(--okds-fw-body-r) var(--okds-fs-body-r)/var(--okds-lh-body-r) var(--okds-font-sans); }
+.okds-caption { font: var(--okds-fw-caption) var(--okds-fs-caption)/var(--okds-lh-caption) var(--okds-font-sans); color: var(--okds-content-subtle); }
+.okds-micro   { font: var(--okds-fw-micro) var(--okds-fs-micro)/var(--okds-lh-micro) var(--okds-font-sans); text-transform: uppercase; letter-spacing: 0.5px; color: var(--okds-content-subtle); }
+
+/* "PNL" numeric pill — signature element */
+.okds-pnl-pill-profit {
+  background: var(--okds-surface-pnl-profit);
+  color: var(--okds-content-pnl-profit);
+  border-radius: var(--okds-radius-sm);
+  padding: 0 10px; min-height: 28px; display: inline-flex; align-items: center;
+  font-weight: 500;
+}
+.okds-pnl-pill-loss {
+  background: var(--okds-surface-pnl-loss);
+  color: var(--okds-content-pnl-loss);
+  border-radius: var(--okds-radius-sm);
+  padding: 0 10px; min-height: 28px; display: inline-flex; align-items: center;
+  font-weight: 500;
+}

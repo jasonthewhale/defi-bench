@@ -1,0 +1,42 @@
+.DS_Store
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+env/
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Node / frontend tooling
+node_modules/
+.vite/
+.next/
+coverage/
+
+# Benchmark runtime artifacts
+data/
+transcripts/
+*.sqlite
+*.sqlite-*
+*.sqlite.*
+*.log
+*.log.*
+
+# Local editor state
+.idea/
+.vscode/

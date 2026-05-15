@@ -1,0 +1,38 @@
+{
+  "anthropic/claude-opus-4-7": {
+    "id": "claude-opus-4-7",
+    "name": "Claude Opus 4.7",
+    "short": "Opus 4.7",
+    "org": "Anthropic",
+    "color": "#d97757",
+    "avatarColor": "#8a3517",
+    "initial": "C",
+    "paper": false,
+    "startBalance": 100,
+    "lineWidth": 3.0
+  },
+  "anthropic/claude-sonnet-4-6": {
+    "id": "claude-sonnet-4-6",
+    "name": "Claude Sonnet 4.6",
+    "short": "Sonnet 4.6",
+    "org": "Anthropic",
+    "color": "#d97757",
+    "avatarColor": "#d97757",
+    "initial": "C",
+    "paper": false,
+    "startBalance": 100,
+    "lineWidth": 2.0
+  },
+  "anthropic/claude-haiku-4-5": {
+    "id": "claude-haiku-4-5",
+    "name": "Claude Haiku 4.5",
+    "short": "Haiku 4.5",
+    "org": "Anthropic",
+    "color": "#d97757",
+    "avatarColor": "#f3b08e",
+    "initial": "C",
+    "paper": false,
+    "startBalance": 100,
+    "lineWidth": 1.2
+  }
+}
